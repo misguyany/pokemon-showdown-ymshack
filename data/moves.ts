@@ -29,7 +29,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	},
 	elfuegodiablo: {
 		num: 9002,
-		accuracy: true,
+		accuracy: 100,
 		basePower: 200,
 		category: "Special",
 		name: "El Fuego Diablo",
@@ -38,6 +38,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		flags: { protect: 1, mirror: 1 },
 		onTry(source) {
 			this.hint("Happy Cinco de Mayo!");
+		},
+		self: {
+			boosts: {
+				spe: -1,
+				def: -1,
+				spd: -1,
+			},
 		},
 		status: 'brn',
 		target: "allAdjacent",

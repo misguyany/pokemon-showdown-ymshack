@@ -21386,4 +21386,34 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		type: "Psychic",
 		contestType: "Clever",
 	},
+	seismicstomp: {
+		num: -1001,
+		accuracy: 90,
+		basePower: 60,
+		category: "Physical",
+		name: "Seismic Stomp",
+		pp: 10,
+		priority: -6,
+		flags: { protect: 1, mirror: 1, metronome: 1, noassist: 1, failcopycat: 1 },
+		forceSwitch: true,
+		target: "normal",
+		type: "Ground",
+		contestType: "Tough",
+	},
+	contaminate: {
+		num: -1002,
+		accuracy: 100,
+		basePower: 70,
+		category: "Special",
+		name: "Contaminate",
+		pp: 20,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, allyanim: 1, metronome: 1, },
+		onHit(target) {
+			if (target.getTypes().join() === 'Poison' || !target.setType('Poison')) return false;
+			this.add('-start', target, 'typechange', 'Poison');
+		},
+		target: "normal",
+		type: "Poison",
+	},
 };

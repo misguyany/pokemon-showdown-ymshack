@@ -7719,4 +7719,14 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Prevents the target from switching out. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field.",
 		shortDesc: "Prevents the target from switching out.",
 	},
+	seismicstomp: {
+		name: "Seismic Stomp",
+		desc: "If both the user and the target have not fainted, the target is forced to switch out and be replaced with a random unfainted ally. This effect fails if the target used Ingrain previously, has the Suction Cups Ability, or this move hit a substitute.",
+		shortDesc: "Forces the target to switch to a random ally.",
+	},
+	contaminate: {
+		name: "Contaminate",
+		desc: "Causes the target to become a Poison type. Type change fails if the target is an Arceus or a Silvally or if the target is Terastallized.",
+		shortDesc: "Changes the target's type to Poison.",
+	},
 };

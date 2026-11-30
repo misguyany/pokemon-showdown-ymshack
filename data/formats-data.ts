@@ -44,7 +44,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	fighteric: {
 		tier: "LC",
 	},
-	firefighterice: {
+	firefighteric: {
 		tier: "NFE",
 	},
 	firefightineric: {

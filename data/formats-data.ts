@@ -1,4 +1,10 @@
 export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable = {
+	jellunri: {
+		tier: "LC",
+	},
+	eclipsces: {
+		tier: "OU",
+	},
 	shadowbuddy: {
 		tier: "ZU",
 	},
@@ -33,6 +39,24 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "NFE",
 	},
 	wetwheelie: {
+		tier: "OU",
+	},
+	fighteric: {
+		tier: "LC",
+	},
+	firefighterice: {
+		tier: "NFE",
+	},
+	firefightineric: {
+		tier: "OU",
+	},
+	twinkleric: {
+		tier: "LC",
+	},
+	babytwinkles: {
+		tier: "NFE",
+	},
+	morphozoy: {
 		tier: "OU",
 	},
 	bulbasaur: {

@@ -93,7 +93,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Fightin' Fire",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		target: "normal",
 		type: "Fighting",
 	},
@@ -105,7 +105,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Septuple-Decker Grapple",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		onTryImmunity(target) {
 			return this.dex.getImmunity('trapped', target);
 		},
@@ -130,6 +130,23 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		target: "normal",
 		type: "Fairy",
+	},
+	multitrackdrifting: {
+		num: 9006,
+		accuracy: 100,
+		basePower: 120,
+		category: "Physical",
+		name: "Multi-Track Drifting",
+		pp: 15,
+		priority: 0,
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		recoil: [33, 100],
+		secondary: {
+			chance: 10,
+			volatileStatus: 'flinch',
+		},
+		target: "normal",
+		type: "Steel",
 	},
 	"10000000voltthunderbolt": {
 		num: 719,

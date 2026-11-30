@@ -59,6 +59,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	morphozoy: {
 		tier: "OU",
 	},
+	steeleric: {
+		tier: "LC",
+	},
+	nuthead: {
+		tier: "NFE",
+	},
+	screwedriver: {
+		tier: "OU",
+	},
 	bulbasaur: {
 		tier: "LC",
 	},

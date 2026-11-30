@@ -182,6 +182,7 @@ interface ModdedBattleActions {
 	canMegaEvoY?: (this: BattleActions, pokemon: Pokemon) => string | undefined | null;
 	canTerastallize?: (this: BattleActions, pokemon: Pokemon) => string | null;
 	canUltraBurst?: (this: BattleActions, pokemon: Pokemon) => string | null;
+	canFinalEvo?: (this: BattleActions, pokemon: Pokemon) => string | null;
 	canZMove?: (this: BattleActions, pokemon: Pokemon) => ZMoveOptions | void;
 	forceSwitch?: (
 		this: BattleActions, damage: SpreadMoveDamage, targets: SpreadMoveTargets, source: Pokemon,
@@ -315,7 +316,7 @@ interface ModdedBattlePokemon {
 	getMoveRequestData?: (this: Pokemon) => {
 		moves: { move: string, id: ID, target?: string, disabled?: boolean }[],
 		maybeDisabled?: boolean, trapped?: boolean, maybeTrapped?: boolean,
-		canMegaEvo?: boolean, canUltraBurst?: boolean, canZMove?: ZMoveOptions,
+		canMegaEvo?: boolean, canUltraBurst?: boolean, canFinalEvo?: boolean, canZMove?: ZMoveOptions,
 	};
 	getMoves?: (this: Pokemon, lockedMove?: string | null, restrictData?: boolean) => {
 		move: string, id: string, disabled?: string | boolean, disabledSource?: string,

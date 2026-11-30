@@ -14,6 +14,18 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Has a 100% chance to make the target flinch. Fails unless it is the user's first turn on the field. Always results in a critical hit.",
 		shortDesc: "Hits first. First turn out only. 100% flinch chance. Always results in a critical hit.",
 	},
+	fightinfire: {
+		name: "Fightin' Fire",
+		desc: "Power doubles if the target is Fire type or is burned.",
+		shortDesc: "Power doubles if the target is burned or Fire type.",
+	},
+	septupledeckergrapple: {
+		name: "Septuple-Decker Grapple",
+		desc: "Prevents the target from switching out. At the end of each turn during effect, the target's Defense and Special Defense are lowered by 1 stage. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field.",
+		shortDesc: "Traps target, lowers Def and SpD by 1 each turn.",
+
+		start: "  {POKEMON} can no longer escape because of Septuple-Decker Grapple!",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

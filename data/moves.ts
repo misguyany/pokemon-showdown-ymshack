@@ -35,7 +35,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "El Fuego Diablo",
 		pp: 5,
 		priority: 0,
-		flags: { protect: 1, mirror: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1 },
 		onTry(source) {
 			this.hint("Happy Cinco de Mayo!");
 		},
@@ -72,6 +72,64 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		willCrit: true,
 		target: "normal",
 		type: "Water",
+	},
+	fightinfire: {
+		num: 9004,
+		accuracy: 100,
+		basePower: 90,
+		basePowerCallback(pokemon, target, move) {
+			if (target.status === 'brn') {
+				this.debug('BP doubled from el fueeego');
+				return move.basePower * 2;
+			}
+			return move.basePower;
+		},
+		onEffectiveness(typeMod, target, type) {
+			if (target !== null) {
+				if (target.status !== 'brn' || type === 'Fire') return 1;
+			}
+		},
+		category: "Physical",
+		name: "Fightin' Fire",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		target: "normal",
+		type: "Fighting",
+	},
+	septupledeckergrapple: {
+		num: 9005,
+		accuracy: 100,
+		basePower: 80,
+		category: "Physical",
+		name: "Septuple-Decker Grapple",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		onTryImmunity(target) {
+			return this.dex.getImmunity('trapped', target);
+		},
+		volatileStatus: 'septupledeckergrapple',
+		condition: {
+			onStart(pokemon, source) {
+				this.add('-start', pokemon, 'move: Septuple-Decker Grapple', `[of] ${source}`);
+			},
+			onResidualOrder: 14,
+			onResidual(pokemon) {
+				const source = this.effectState.source;
+				if (source && (!source.isActive || source.hp <= 0 || !source.activeTurns)) {
+					delete pokemon.volatiles['septupledeckergrapple'];
+					this.add('-end', pokemon, 'Septuple-Decker Grapple', '[partiallytrapped]', '[silent]');
+					return;
+				}
+				this.boost({ def: -1, spd: -1 }, pokemon, source, this.dex.getActiveMove('septupledeckergrapple'));
+			},
+			onTrapPokemon(pokemon) {
+				if (this.effectState.source?.isActive) pokemon.tryTrap();
+			},
+		},
+		target: "normal",
+		type: "Fairy",
 	},
 	"10000000voltthunderbolt": {
 		num: 719,

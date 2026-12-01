@@ -6345,4 +6345,23 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "(DOU)",
 		natDexTier: "OU",
 	},
+	boxling: {
+		tier: "LC",
+	},
+	broxl: {
+		tier: "OU",
+		doublesTier: "(DOU)",
+		natDexTier: "OU",
+	},
+	oinkoin: {
+		tier: "LC",
+	},
+	moneyhog: {
+		tier: "NFE",
+	},
+	swinance: {
+		tier: "OU",
+		doublesTier: "(DOU)",
+		natDexTier: "OU",
+	},
 };

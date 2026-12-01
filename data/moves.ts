@@ -86,7 +86,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		onEffectiveness(typeMod, target, type) {
 			if (target !== null) {
-				if (target.status !== 'brn' || type === 'Fire') return 1;
+				if (target.status === 'brn' || type === 'Fire') return 1;
 			}
 		},
 		category: "Physical",

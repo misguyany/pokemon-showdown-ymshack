@@ -26,6 +26,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 
 		start: "  {POKEMON} can no longer escape because of Septuple-Decker Grapple!",
 	},
+	multitrackdrifting: {
+		name: "Multi-Track Drifting",
+		desc: "Has a 10% chance to make the target flinch. If the target lost HP, the user takes recoil damage equal to 33% the HP lost by the target, rounded half up, but not less than 1 HP.",
+		shortDesc: "Has 33% recoil. 10% flinch chance.",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

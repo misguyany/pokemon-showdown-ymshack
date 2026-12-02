@@ -305,6 +305,18 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		evoLevel: 36,
 		eggGroups: ["Amorphous", "Field"],
 	},
+	intresting: {
+		num: 9019,
+		name: "Intresting",
+		types: ["Bug", "Normal"],
+		genderRatio: { M: 0.55, F: 0.45 },
+		baseStats: { hp: 30, atk: 35, def: 20, spa: 65, spd: 179, spe: 70 },
+		abilities: { 0: "Liquid Ooze", 1: "Leaf Guard", H: "Suction Cups" },
+		heightm: 919,
+		weightkg: 599,
+		color: "Yellow",
+		eggGroups: ["Bug", "Monster"],
+	},
 	bulbasaur: {
 		num: 1,
 		name: "Bulbasaur",

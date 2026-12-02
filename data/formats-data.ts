@@ -68,6 +68,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	screwedriver: {
 		tier: "OU",
 	},
+	intresting: {
+		tier: "ZU",
+	},
 	bulbasaur: {
 		tier: "LC",
 	},

@@ -1950,7 +1950,7 @@ export class BattleActions {
 	canFinalEvo(pokemon: Pokemon) {
 		const species = pokemon.baseSpecies;
 		const altForme = species.otherFormes && this.dex.species.get(species.otherFormes[0]);
-		if (pokemon.baseSpecies.name === 'Shadow Buddy' && altForme?.requiredMove &&
+		if (pokemon.baseSpecies.id === 'shadowbuddy' && altForme?.requiredMove &&
 			pokemon.baseMoves.includes(toID(altForme.requiredMove))) {
 			return "Shadow Buddy-Final";
 		}
@@ -1995,7 +1995,7 @@ export class BattleActions {
 	runMegaEvoY?: (this: BattleActions, pokemon: Pokemon) => boolean;
 
 	canTerastallize(pokemon: Pokemon) {
-		if (pokemon.getItem().zMove || pokemon.canMegaEvo || this.dex.gen !== 9) {
+		if (pokemon.getItem().zMove || pokemon.canMegaEvo || this.dex.gen !== 9 || pokemon.baseSpecies.id === 'shadowbuddy') {
 			if (pokemon.getItem().id === 'abominablebuddykugelblitz') {
 				return pokemon.teraType;
 			} else {

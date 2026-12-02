@@ -68,8 +68,9 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		mod: 'gen3',
 		gameType: 'freeforall',
 		rated: false,
-		ruleset: ['Standard', '!OHKO Clause', '!Species Clause'],
+		ruleset: ['Standard', '!OHKO Clause', '!Species Clause', 'Evasion Abilities Clause'],
 		banlist: ['Uber', 'Arena Trap', 'Shadow Tag'],
+		unbanlist: ['Mew']
 	},
 	{
 		name: "[Gen 2] Free-For-All",

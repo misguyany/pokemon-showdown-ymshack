@@ -1,4 +1,7 @@
 export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable = {
+	hazdrel: {
+		tier: "OU",
+	},
 	jellunri: {
 		tier: "LC",
 	},

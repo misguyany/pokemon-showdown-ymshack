@@ -1,4 +1,16 @@
 export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
+	hazdrel: {
+		num: 8994,
+		name: "Hazdrel",
+		types: ["Electric", "Flying"],
+		gender: "N",
+		baseStats: { hp: 100, atk: 80, def: 85, spa: 140, spd: 90, spe: 105 },
+		abilities: { 0: "Prankster", 1: "Teravolt", H: "Drizzle" },
+		heightm: 8,
+		weightkg: 103,
+		color: "Blue",
+		eggGroups: ["Undiscovered"],
+	},
 	jellunri: {
 		num: 8995,
 		name: "Jellunri",

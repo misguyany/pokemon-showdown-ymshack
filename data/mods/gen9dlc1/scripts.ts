@@ -38,6 +38,9 @@ export const Scripts: ModdedBattleScriptsData = {
 			if (pokemon.species.name === 'Terapagos-Terastal') {
 				pokemon.formeChange('Terapagos-Stellar', null, true);
 			}
+			if (pokemon.species.name === 'Light Buddy') {
+				pokemon.formeChange('Light Buddy-Stellar', null, true);
+			}
 			if (pokemon.species.baseSpecies === 'Morpeko' && !pokemon.transformed &&
 				pokemon.baseSpecies.id !== pokemon.species.id
 			) {

@@ -1,6 +1,212 @@
 // List of flags and their descriptions can be found in sim/dex-moves.ts
 
 export const Moves: import('../sim/dex-moves').MoveDataTable = {
+	buddymaelstrom: {
+		num: 8995,
+		accuracy: 100,
+		basePower: 80,
+		category: "Special",
+		name: "Buddy Maelstrom",
+		pp: 10,
+		priority: 0,
+		flags: {protect: 1},
+		target: "normal",
+		type: "Normal",
+		ignoreImmunity: { 'Normal': true },
+		onModifyType(move, pokemon) {
+			if (pokemon.species.name === 'Light Buddy-Stellar') {
+				move.type = 'Stellar';
+				if (pokemon.terastallized && pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) {
+					move.category = 'Physical';
+				}
+			}
+		},
+		onModifyMove(move, pokemon) {
+			if (pokemon.species.name === 'Light Buddy-Stellar') {
+				move.target = 'allAdjacentFoes';
+				move.basePower = 120;
+				move.accuracy = true;
+			}
+		},
+		onEffectiveness(typeMod, target, type, move) {
+			if (move.type === 'Normal') {
+				if (target !== null) {
+					if (target.types.includes('Ghost')) {
+						return -1;
+					}
+				}
+			}
+			else if (move.type === 'Stellar') {
+				if (target !== null) {
+					return 1;
+				}
+			}
+		},
+		onTryHit(pokemon, target, move) {
+			if (move.type === 'Stellar') {
+				const r = this.random(7);
+				if (r === 1) {
+					this.hint("I'm gonna fix your game!");
+				} else if (r === 2) {
+					this.hint("Did I hear something just now? Must be my imagination...");
+				} else if (r === 3) {
+					this.hint("This is almost TOO easy...");
+				} else if (r === 4) {
+					this.hint("Eat this, you stupid idiotic morons!");
+				} else if (r === 5) {
+					this.hint("Scrub..!");
+				} else if (r === 6) {
+					this.hint("Noob..!");
+				} else if (r === 5) {
+					this.hint("Wreeeecked!");
+				}
+			// will shatter screens through sub, before you hit
+			pokemon.side.removeSideCondition('reflect');
+			pokemon.side.removeSideCondition('lightscreen');
+			pokemon.side.removeSideCondition('auroraveil');
+			}
+		},
+	},
+	buddymaelstromsource: {
+		num: 8996,
+		accuracy: 100,
+		basePower: 120,
+		category: "Special",
+		name: "Buddy Maelstrom",
+		pp: 10,
+		priority: 0,
+		flags: {protect: 1},
+		onTry(source) {
+			const r = this.random(7);
+				if (r === 1) {
+					this.hint("I'm gonna fix your game!");
+				} else if (r === 2) {
+					this.hint("Did I hear something just now? Must be my imagination...");
+				} else if (r === 3) {
+					this.hint("This is almost TOO easy...");
+				} else if (r === 4) {
+					this.hint("Eat this, you stupid idiotic morons!");
+				} else if (r === 5) {
+					this.hint("Scrub..!");
+				} else if (r === 6) {
+					this.hint("Noob..!");
+				} else if (r === 5) {
+					this.hint("Wreeeecked!");
+				}
+		},
+		onTryHit(pokemon) {
+			// will shatter screens through sub, before you hit
+			pokemon.side.removeSideCondition('reflect');
+			pokemon.side.removeSideCondition('lightscreen');
+			pokemon.side.removeSideCondition('auroraveil');
+		},
+		onEffectiveness(typeMod, target, type) {
+			if (target !== null) {
+				return 1;
+			}
+		},
+		target: "allAdjacentFoes",
+		type: "Stellar",
+	},
+	thousandbuddyformalpha: {
+		num: 8997,
+		accuracy: 100,
+		basePower: 80,
+		category: "Special",
+		name: "Thousand-Buddyform Alpha",
+		pp: 15,
+		priority: 0,
+		flags: {protect: 1},
+		onModifyMove(move, pokemon) {
+			if (pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) move.category = 'Physical';
+		},
+		volatileStatus: 'confusion',
+		target: "normal",
+		type: "Psychic",
+	},
+	thousandbuddyformomega: {
+		num: 8998,
+		accuracy: 100,
+		basePower: 80,
+		category: "Special",
+		name: "Thousand-Buddyform Omega",
+		pp: 15,
+		priority: 0,
+		flags: {protect: 1},
+		onModifyMove(move, pokemon) {
+			if (pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) move.category = 'Physical';
+		},
+		volatileStatus: 'torment',
+		condition: {
+			noCopy: true,
+			onStart(pokemon, source, effect) {
+				if (pokemon.volatiles['dynamax']) {
+					delete pokemon.volatiles['torment'];
+					return false;
+				}
+				if (effect?.id === 'gmaxmeltdown') this.effectState.duration = 3;
+				this.add('-start', pokemon, 'Torment');
+			},
+			onEnd(pokemon) {
+				this.add('-end', pokemon, 'Torment');
+			},
+			onDisableMove(pokemon) {
+				if (pokemon.lastMove && pokemon.lastMove.id !== 'struggle') pokemon.disableMove(pokemon.lastMove.id);
+			},
+		},
+		target: "normal",
+		type: "Dragon",
+	},
+	buddyhyperbombphi: {
+		num: 8999,
+		accuracy: 100,
+		basePower: 80,
+		category: "Special",
+		name: "Buddy Hyperbomb Phi",
+		pp: 15,
+		priority: 0,
+		flags: {protect: 1},
+		onModifyMove(move, pokemon) {
+			if (pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) move.category = 'Physical';
+		},
+		secondary: {
+			chance: 30,
+			status: 'brn',
+		},
+		target: "normal",
+		type: "Fire",
+	},
+	buddyhypernovaendofaneyebrowgeddontwinmoonreprise: {
+		num: 9000,
+		accuracy: true,
+		basePower: 999,
+		category: "Special",
+		name: "Buddy Hypernova ~ End Of An Eyebrowgeddon (Twin Moon Reprise)",
+		pp: 1,
+		priority: 5,
+		flags: {},
+		onModifyMove(move, pokemon) {
+			if (pokemon.getStat('atk', false, true) > pokemon.getStat('spa', false, true)) move.category = 'Physical';
+		},
+		onTry(source) {
+			this.hint("You're earlier than a thousand years to defeat me...");
+		},
+		onTryHit(pokemon) {
+			// will shatter screens through sub, before you hit
+			pokemon.side.removeSideCondition('reflect');
+			pokemon.side.removeSideCondition('lightscreen');
+			pokemon.side.removeSideCondition('auroraveil');
+		},
+		onEffectiveness(typeMod, target, type) {
+			if (target !== null) {
+				return 1;
+			}
+		},
+		ignoreAbility: true,
+		isZ: "abominablebuddykugelblitz",
+		target: "allAdjacent",
+		type: "Stellar",
+	},
 	defendsnorest: {
 		num: 9001,
 		accuracy: true,
@@ -86,7 +292,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		onEffectiveness(typeMod, target, type) {
 			if (target !== null) {
-				if (target.status === 'brn' || type === 'Fire') return 1;
+				if (target.status === 'brn' || target.types.includes('Fire')) return 1;
 			}
 		},
 		category: "Physical",

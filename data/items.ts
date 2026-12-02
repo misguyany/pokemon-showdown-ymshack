@@ -1,4 +1,24 @@
 export const Items: import('../sim/dex-items').ItemDataTable = {
+	abominablebuddykugelblitz: {
+		name: "Abominable Buddy Kugelblitz",
+		spritenum: 9999,
+		onTakeItem(item, pokemon, source) {
+			if ((source?.baseSpecies.name === 'Light Buddy') || (source?.baseSpecies.name === 'Light Buddy-Stellar') || pokemon.baseSpecies.name === 'Light Buddy' || pokemon.baseSpecies.name === 'Light Buddy-Stellar') {
+				return false;
+			}
+			return true;
+		},
+		zMove: "Buddy Hypernova ~ End Of An Eyebrowgeddon (Twin Moon Reprise)",
+		zMoveFrom: "Buddy Maelstrom",
+		itemUser: ["Light Buddy-Stellar"],
+		num: 9999,
+		onResidualOrder: 28,
+		onResidualSubOrder: 3,
+		onResidual(pokemon) {
+			if (pokemon.baseSpecies.name !== 'Light Buddy' && pokemon.baseSpecies.name !== 'Light Buddy-Stellar')
+			pokemon.addVolatile('curse');
+		},
+	},
 	abilityshield: {
 		name: "Ability Shield",
 		spritenum: 746,

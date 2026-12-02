@@ -40,6 +40,30 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 0.1,
 		num: 0,
 	},
+	buddybreak: {
+		// effectiveness implemented in sim/pokemon.ts:Pokemon#runEffectiveness
+		flags: { failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, breakable: 1 },
+		name: "Buddy Break",
+		rating: 3.5,
+		num: 8999,
+	},
+	buddyformomegax: {
+		name: "Buddyform Omega-X",
+		onStart(pokemon) {
+			this.boost({ atk: 1, def: 1, spa: 1, spd: 1, spe: 1 }, pokemon);
+		},
+		onAfterTerastallization(pokemon) {
+			if (pokemon.baseSpecies.name !== 'Light Buddy-Stellar') return;
+			if (this.field.weather || this.field.terrain) {
+				this.add('-ability', pokemon, 'Buddyform Omega-X');
+				this.field.clearWeather();
+				this.field.clearTerrain();
+			}
+		},
+		flags: { failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, breakable: 1 },
+		rating: 5,
+		num: 9000,
+	},
 	adaptability: {
 		onModifySTAB(stab, source, target, move) {
 			if (move.forceSTAB || source.hasType(move.type)) {

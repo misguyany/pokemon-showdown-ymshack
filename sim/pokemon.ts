@@ -2258,6 +2258,19 @@ export class Pokemon {
 			this.abilityState.resisted = true;
 			return -1;
 		}
+		if (this.species.name === 'Light Buddy' && this.hasAbility('Buddy Break') &&
+			!this.battle.suppressingAbility(this)) {
+			if (move.hit === 1) delete this.abilityState.resisted; // reset for first hit
+			if (this.abilityState.resisted) return -1; // all hits of multi-hit move should be not very effective
+			if (move.category === 'Status' || move.id === 'struggle' || !this.runImmunity(move) ||
+				totalTypeMod < 0 || this.hp < this.maxhp) {
+				return totalTypeMod;
+			}
+
+			this.battle.add('-activate', this, 'ability: Buddy Break');
+			this.abilityState.resisted = true;
+			return -1;
+		}
 		return totalTypeMod;
 	}
 

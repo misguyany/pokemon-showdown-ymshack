@@ -1,5 +1,8 @@
 export const Aliases: import('../sim/dex').AliasesTable = {
 	// formats
+	zlightbuddy: "Buddy Hypernova ~ End Of An Eyebrowgeddon (Twin Moon Reprise)",
+	buddyhypernova: "Buddy Hypernova ~ End Of An Eyebrowgeddon (Twin Moon Reprise)",
+
 	randbats: "[Gen 9] Random Battle",
 	randbat: "[Gen 9] Random Battle",
 	uber: "[Gen 9] Ubers",

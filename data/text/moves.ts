@@ -1,4 +1,29 @@
 export const MovesText: { [id: IDEntry]: MoveText } = {
+	buddymaelstrom: {
+		name: "Buddy Maelstrom",
+		desc: "Light Buddy: Hits Ghost types with not-very-effective damage. Light Buddy-Stellar: Stellar type, hits all foes, breaks screens, and always deals super-effective damage. There is no escaping this move, for your fate has already been sealed...",
+		shortDesc: "Light Buddy: Hits Ghost types with 0.5× effectiveness. Light Buddy-Stellar: Stellar type, never misses, hits all foes, breaks screens, always hits with 2× effectiveness. Physical if user's Atk > Sp. Atk.",
+	},
+	thousandbuddyformalpha: {
+		name: "Thousand-Buddyform Alpha",
+		desc: "Confuses the target. This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes.",
+		shortDesc: "Confuses target. Physical if user's Atk > Sp. Atk.",
+	},
+	thousandbuddyformomega: {
+		name: "Thousand-Buddyform Omega",
+		desc: "Inflicts torment on the target. This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes.",
+		shortDesc: "Torments target. Physical if user's Atk > Sp. Atk.",
+	},
+	buddyhyperbombphi: {
+		name: "Buddy Hyperbomb Phi",
+		desc: "Has a 30% chance to burn the target. This move becomes a physical attack if the user's Attack is greater than its Special Attack, including stat stage changes.",
+		shortDesc: "30% burn chance. Physical if user's Atk > Sp. Atk.",
+	},
+	buddyhypernovaendofaneyebrowgeddontwinmoonreprise: {
+		name: "Buddy Hypernova ~ End Of An Eyebrowgeddon (Twin Moon Reprise)",
+		desc: "Fatal",
+		shortDesc: "Fatal",
+	},
 	defendsnorest: {
 		name: "Defend Snorest",
 		desc: "The user Defends their Snorest. (needs citation)",

@@ -1,4 +1,18 @@
 export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
+	buddybreak: {
+		name: "Buddy Break",
+		desc: "If this Eyebrowmon is Light Buddy at full HP, the effectiveness of attacks against him are changed to 0.5 unless this Eyebrowmon is immune to the move. Multi-hit moves retain the same effectiveness throughout the attack.",
+		shortDesc: "Light Buddy: If full HP, attacks taken have 0.5× effectiveness unless naturally immune.",
+
+		activate: "  {POKEMON} is exerting his radiant power! He's distorting type matchups!",
+	},
+	buddyformomegax: {
+		name: "Buddyform Omega-X",
+		desc: "When Light Buddy Terastallizes, the effects of weather and terrain end instantly. He also gets an omniboost and I really don't know why he's allowed to get away with this.",
+		shortDesc: "Light Buddy-Stellar: Terastallizing ends the effects of weather and terrain. Once per battle. All stats are raised by 1 stage on activation",
+
+		activate: "  Light Buddy has entered his ultimate form! This isn't looking good, folks!",
+	},
 	noability: {
 		name: "No Ability",
 		shortDesc: "Does nothing.",

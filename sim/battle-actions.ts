@@ -1506,10 +1506,12 @@ export class BattleActions {
 	}
 
 	canZMove(pokemon: Pokemon) {
+		if ((pokemon.baseSpecies.name) !== 'Light Buddy' && (pokemon.baseSpecies.name) !== 'Light Buddy-Stellar' && pokemon.side.zMoveUsed === false) {
 		if (pokemon.side.zMoveUsed ||
 			(pokemon.transformed &&
 				(pokemon.species.isMega || pokemon.species.isPrimal || pokemon.species.forme === "Ultra" || pokemon.species.forme === "Final"))
 		) return;
+		}
 		const item = pokemon.getItem();
 		if (!item.zMove) return;
 		if (item.itemUser && !item.itemUser.includes(pokemon.species.name)) return;
@@ -1994,7 +1996,11 @@ export class BattleActions {
 
 	canTerastallize(pokemon: Pokemon) {
 		if (pokemon.getItem().zMove || pokemon.canMegaEvo || this.dex.gen !== 9) {
+			if (pokemon.getItem().id === 'abominablebuddykugelblitz') {
+				return pokemon.teraType;
+			} else {
 			return null;
+			}
 		}
 		return pokemon.teraType;
 	}
@@ -2027,6 +2033,9 @@ export class BattleActions {
 		if (pokemon.species.name === 'Terapagos-Terastal') {
 			pokemon.formeChange('Terapagos-Stellar', null, true);
 		}
+		if (pokemon.species.name === 'Light Buddy') {
+				pokemon.formeChange('Light Buddy-Stellar', null, true);
+			}
 		if (pokemon.species.baseSpecies === 'Morpeko' && !pokemon.transformed &&
 			pokemon.baseSpecies.id !== pokemon.species.id
 		) {

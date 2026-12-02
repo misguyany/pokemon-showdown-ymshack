@@ -158,6 +158,7 @@ export const translations: TranslationCatalog = {
 	"Dynamax": null,
 	"Dynamax Level": null,
 	"Ultra Burst": null,
+	"Final Form": null,
 
 	// TRANSLATORS: type effectiveness
 	"Super effective": null,

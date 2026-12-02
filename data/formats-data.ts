@@ -11,6 +11,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	shadowbuddyfinal: {
 		tier: "ZU",
 	},
+	lightbuddy: {
+		tier: "Uber",
+	},
+	lightbuddystellar: {
+		tier: "AG",
+	},
 	piscea: {
 		tier: "LC",
 	},

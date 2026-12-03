@@ -363,6 +363,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Kamigami",
 		types: ["Fighting", "Normal"],
 		baseStats: { hp: 1, atk: 200, def: 1, spa: 5, spd: 1, spe: 255 },
+		maxHP: 1,
 		abilities: { 0: "Wind Rider", 1: "Sharpness", H: "Hyperagile" },
 		heightm: 0.1,
 		weightkg: 0.01,

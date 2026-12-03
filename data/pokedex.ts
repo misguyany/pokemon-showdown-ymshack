@@ -368,7 +368,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		weightkg: 0.01,
 		color: "White",
 		eggGroups: ["Human-Like"],
-	}
+	},
 	bulbasaur: {
 		num: 1,
 		name: "Bulbasaur",

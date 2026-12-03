@@ -82,7 +82,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	kamigami: {
 		tier: "OU",
-	}
+	},
 	bulbasaur: {
 		tier: "LC",
 	},

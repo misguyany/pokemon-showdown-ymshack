@@ -154,7 +154,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			bide: ["7L1"],
 			rage: ["7L5"],
 		}
-	}
+	},
 	lightbuddy: {
 		learnset: {
 			buddymaelstrom: ["9L1"],

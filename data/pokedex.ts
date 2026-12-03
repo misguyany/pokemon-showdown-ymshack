@@ -358,6 +358,17 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "Yellow",
 		eggGroups: ["Bug", "Monster"],
 	},
+	kamigami: {
+		num: 9020,
+		name: "Kamigami",
+		types: ["Fighting", "Normal"],
+		baseStats: { hp: 1, atk: 200, def: 1, spa: 5, spd: 1, spe: 255 },
+		abilities: { 0: "Wind Rider", 1: "Sharpness", H: "Hyperagile" },
+		heightm: 0.1,
+		weightkg: 0.01,
+		color: "White",
+		eggGroups: ["Human-Like"],
+	}
 	bulbasaur: {
 		num: 1,
 		name: "Bulbasaur",

@@ -64,6 +64,17 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 5,
 		num: 9000,
 	},
+	hyperagile: {
+		onModifyAccuracyPriority: -1,
+		onModifyAccuracy(accuracy) {
+			if (typeof accuracy !== 'number') return;
+			this.debug('hyperagile - decreasing accuracy');
+			return this.chainModify([1351, 4096]);
+		},
+		flags: { breakable: 1 },
+		name: "Hyperagile",
+		rating: 1.5,
+	},
 	adaptability: {
 		onModifySTAB(stab, source, target, move) {
 			if (move.forceSTAB || source.hasType(move.type)) {

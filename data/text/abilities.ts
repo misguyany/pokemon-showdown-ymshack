@@ -13,6 +13,11 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 
 		activate: "  Light Buddy has entered his ultimate form! This isn't looking good, folks!",
 	},
+	hyperagile: {
+		name: "Hyperagile",
+		desc: "The accuracy of moves used against this Pokemon is multiplied by 0.33.",
+		shortDesc: "This Pokemon's evasiveness is 3×.",
+	},
 	noability: {
 		name: "No Ability",
 		shortDesc: "Does nothing.",

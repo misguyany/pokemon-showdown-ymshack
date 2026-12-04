@@ -387,7 +387,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Target Practice",
 		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 		onTryHit(target, source) {
 			if (source.volatiles['lockon']) return false;
 		},

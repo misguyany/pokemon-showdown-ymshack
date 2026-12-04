@@ -161,6 +161,8 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			thousandbuddyformalpha: ["9L1"],
 			thousandbuddyformomega: ["9L1"],
 			buddyhyperbombphi: ["9L1"],
+			evictionnotice: ["9M"],
+			targetpractice: ["9M"],
 			acidspray: ["9M"],
 			acrobatics: ["9M", "8M", "7M", "6M", "5M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M", "3M"],

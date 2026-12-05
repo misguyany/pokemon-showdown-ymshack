@@ -104497,4 +104497,14 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			zenheadbutt: ["9M", "9L49"],
 		},
 	},
+	sketchop: {
+		learnset: {
+			sketch: ["9L1"],
+		},
+	},
+	chromago: {
+		learnset: {
+			sketch: ["9L1"],
+		},
+	},
 };

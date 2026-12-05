@@ -354,6 +354,61 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Steel",
 	},
+	evictionnotice: {
+		num: 9007,
+		accuracy: true,
+		basePower: 0,
+		category: "Status",
+		name: "Eviction Notice",
+		pp: 10,
+		priority: -8,
+		flags: { metronome: 1, noassist: 1, failcopycat: 1 },
+		onTry(source) {
+			if (this.field.getPseudoWeather('trickroom')) {
+				this.field.removePseudoWeather('trickroom');
+			}
+			if (this.field.getPseudoWeather('magicroom')) {
+				this.field.removePseudoWeather('magicroom');
+			}
+			if (this.field.getPseudoWeather('wonderroom')) {
+				this.field.removePseudoWeather('wonderroom');
+			}
+		},
+		forceSwitch: true,
+		selfSwitch: true,
+		target: "allAdjacent",
+		type: "Dark",
+	},
+	targetpractice: {
+		num: 9008,
+		accuracy: 100,
+		basePower: 80,
+		category: "Physical",
+		name: "Target Practice",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		onTryHit(target, source) {
+			if (source.volatiles['lockon']) return false;
+		},
+		onHit(target, source) {
+			source.addVolatile('lockon', target);
+			this.add('-activate', source, 'move: Lock-On', `[of] ${target}`);
+		},
+		condition: {
+			noCopy: true, // doesn't get copied by Baton Pass
+			duration: 2,
+			onSourceInvulnerabilityPriority: 1,
+			onSourceInvulnerability(target, source, move) {
+				if (move && source === this.effectState.target && target === this.effectState.source) return 0;
+			},
+			onSourceAccuracy(accuracy, target, source, move) {
+				if (move && source === this.effectState.target && target === this.effectState.source) return true;
+			},
+		},
+		target: "normal",
+		type: "Steel",
+	},
 	"10000000voltthunderbolt": {
 		num: 719,
 		accuracy: true,

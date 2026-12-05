@@ -56,6 +56,15 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Has a 10% chance to make the target flinch. If the target lost HP, the user takes recoil damage equal to 33% the HP lost by the target, rounded half up, but not less than 1 HP.",
 		shortDesc: "Has 33% recoil. 10% flinch chance.",
 	},
+	targetpractice: {
+		name: "Target Practice",
+		shortDesc: "User's next move will not miss the target.",
+	},
+	evictionnotice: {
+		name: "Eviction Notice",
+		desc: "The effects of all room moves are cleared upon using this move. If both the user and the target have not fainted, the target is forced to switch out and be replaced with a random unfainted ally. This effects all adjacent Pokemon, including the user, though the user is allowed to choose an ally to switch into. This effect fails if the target used Ingrain previously, has the Suction Cups Ability, or this move hit a substitute.",
+		shortDesc: "Clears rooms. Forces everyone to switch to a random ally, except the user, who must choose an ally to switch into. Always goes last.",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

@@ -2995,6 +2995,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	blastoise: {
 		learnset: {
+			targetpractice: ["9M"],
 			aquajet: ["8V"],
 			aquatail: ["9L30", "8L30", "7T", "7L33", "6T", "6L32", "5T", "5L32", "4T", "4L32"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
@@ -3276,6 +3277,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	beedrill: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["7M", "6M", "5M"],
 			aerialace: ["7M", "6M", "5M", "4M", "3M"],
 			agility: ["8V", "7L38", "7V", "6L31", "5L31", "4L31", "3L40"],
@@ -3839,6 +3841,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	raticatealola: {
 		learnset: {
+			evictionnotice: ["9M"],
 			assurance: ["7L19"],
 			attract: ["7M"],
 			bite: ["8V", "7L10"],
@@ -12967,6 +12970,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	golemalola: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["7T"],
 			attract: ["7M"],
 			bide: ["8V"],
@@ -13692,6 +13696,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	slowbrogalar: {
 		learnset: {
+			targetpractice: ["9M"],
 			acid: ["9L1", "8L1"],
 			acidspray: ["9M"],
 			amnesia: ["9M", "9L27", "8M", "8L27"],
@@ -14059,6 +14064,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	magnemite: {
 		learnset: {
+			targetpractice: ["9M"],
 			bide: ["7V"],
 			charge: ["9M"],
 			chargebeam: ["9M", "7M", "6M", "5M", "4M"],
@@ -14141,6 +14147,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	magneton: {
 		learnset: {
+			targetpractice: ["9M"],
 			bide: ["7V"],
 			charge: ["9M"],
 			chargebeam: ["9M", "7M", "6M", "5M", "4M"],
@@ -14232,6 +14239,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	magnezone: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			barrier: ["7L1", "6L1", "5L1", "4L1"],
 			bodypress: ["9M", "8M"],
@@ -16069,6 +16077,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	drowzee: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["7T"],
 			assist: ["7E", "6E", "5E", "4E", "3E"],
 			attract: ["7M", "7V", "6M", "5M", "4M", "3M"],
@@ -16195,6 +16204,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	hypno: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["7T"],
 			attract: ["7M", "7V", "6M", "5M", "4M", "3M"],
 			barrier: ["8V"],
@@ -18623,6 +18633,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	rhyperior: {
 		learnset: {
+			targetpractice: ["9M"],
 			ancientpower: ["4T"],
 			aquatail: ["7T", "6T", "5T", "4T"],
 			attract: ["8M", "7M", "6M", "5M", "4M"],
@@ -19442,6 +19453,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	horsea: {
 		learnset: {
+			targetpractice: ["9M"],
 			agility: ["9M", "9L30", "8M", "8L30", "8V", "7L36", "7V", "6L23", "5L23", "4L23", "3L36"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
 			aurorabeam: ["9E", "8E", "7E", "7V", "6E", "5E", "4E", "3E"],
@@ -19524,6 +19536,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	seadra: {
 		learnset: {
+			targetpractice: ["9M"],
 			agility: ["9M", "9L30", "8M", "8L30", "8V", "7L38", "7V", "6L23", "5L23", "4L23", "3L40", "3S0"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
 			bide: ["7V"],
@@ -19607,6 +19620,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	kingdra: {
 		learnset: {
+			targetpractice: ["9M"],
 			agility: ["9M", "9L30", "8M", "8L30", "7L38", "7V", "6L23", "5L23", "4L23", "3L40", "3S0"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
 			blizzard: ["9M", "8M", "7M", "7V", "6M", "5M", "4M", "3M"],
@@ -29427,6 +29441,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	yanma: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M", "3M"],
 			aircutter: ["9M", "9L14", "4T"],
 			airslash: ["9M", "9L54", "7L54", "6L54", "5L54", "4L54"],
@@ -29503,6 +29518,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	yanmega: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M"],
 			aircutter: ["9M", "4T"],
 			airslash: ["9M", "9L1", "7L1", "6L1", "5L54", "4L49"],
@@ -29923,6 +29939,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	murkrow: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M", "3M"],
 			aircutter: ["9M", "4T"],
@@ -30026,6 +30043,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	honchkrow: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M"],
 			aircutter: ["9M", "4T"],
@@ -30585,6 +30603,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	forretress: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["7T"],
 			attract: ["7M", "7V", "6M", "5M", "4M", "3M"],
 			autotomize: ["7L1", "6L32", "5L32"],
@@ -33199,6 +33218,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	cursola: {
 		learnset: {
+			evictionnotice: ["9M"],
 			amnesia: ["8M"],
 			ancientpower: ["8L20"],
 			astonish: ["8L1"],
@@ -33273,6 +33293,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	remoraid: {
 		learnset: {
+			targetpractice: ["9M"],
 			acidspray: ["8E", "7E", "6E", "5E"],
 			assurance: ["8M"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
@@ -33349,6 +33370,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	octillery: {
 		learnset: {
+			targetpractice: ["9M"],
 			assurance: ["8M"],
 			attract: ["8M", "7M", "7V", "6M", "5M", "4M", "3M"],
 			aurorabeam: ["8L16", "7L1", "7V", "6L1", "5L1", "4L1", "3L22"],
@@ -33617,6 +33639,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	mantine: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["8M", "7M", "6M", "5M"],
 			aerialace: ["7M", "6M", "5M", "4M", "3M"],
 			agility: ["8M", "8L20", "7L32", "7V", "6L32", "5L19", "4L19", "3L29"],
@@ -40089,6 +40112,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	nosepass: {
 		learnset: {
+			targetpractice: ["9M"],
 			ancientpower: ["5D", "4T"],
 			attract: ["7M", "6M", "5M", "4M", "3M"],
 			block: ["9L7", "7T", "7L7", "7E", "6T", "6L7", "6E", "5T", "5L8", "5E", "4T", "4L19", "4E", "3L16"],
@@ -40180,6 +40204,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	probopass: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["7T"],
 			ancientpower: ["4T"],
 			attract: ["7M", "6M", "5M", "4M"],
@@ -40446,6 +40471,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	sableye: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M", "3M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L3", "8L3", "7L9", "6L9", "5L11", "4L11", "3L13"],
@@ -40870,6 +40896,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	aggron: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M", "4M", "3M"],
 			ancientpower: ["4T"],
 			aquatail: ["7T", "6T", "5T", "4T"],
@@ -42171,6 +42198,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	carvanha: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["8M", "8L36", "7L39", "6L36", "5L36", "4L36", "3L43"],
 			ancientpower: ["8E", "7E", "6E", "5E", "4T", "4E"],
 			aquajet: ["8L1", "7L11", "6L11", "5L31", "4L31"],
@@ -42249,6 +42277,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	sharpedo: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["8M", "8L40", "7L45", "6L45", "5L45", "4L45", "3L53"],
 			ancientpower: ["4T"],
 			aquajet: ["8L1", "7L11", "6L11", "6S0", "5L34", "4L34"],
@@ -44373,6 +44402,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	whiscash: {
 		learnset: {
+			evictionnotice: ["9M"],
 			amnesia: ["9M", "9L18", "8M", "8L18", "7L15", "6L15", "5L18", "4L18", "3L21"],
 			aquatail: ["9L24", "8L24", "7T", "7L28", "6T", "6L28", "5T", "5L39", "4T", "4L39", "4S0"],
 			attract: ["8M", "7M", "6M", "5M", "4M", "3M"],
@@ -44558,6 +44588,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	crawdaunt: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M", "4M", "3M"],
 			ancientpower: ["4T"],
 			attract: ["8M", "7M", "6M", "5M", "4M", "3M"],
@@ -44755,6 +44786,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	claydol: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T", "5M"],
 			ancientpower: ["8L18", "7L19", "6L19", "5L21", "4T", "4L25", "3L25"],
 			bodypress: ["8M"],
@@ -45716,6 +45748,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	duskull: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L9", "6L9", "5L14", "4L14", "3L16", "3S1"],
 			attract: ["8M", "7M", "6M", "5M", "4M", "3M"],
@@ -45806,6 +45839,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	dusclops: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L1", "6L1", "5L14", "4L14", "3L16"],
 			attract: ["8M", "7M", "6M", "5M", "4M", "3M"],
@@ -45915,6 +45949,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	dusknoir: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L1", "6L1", "5L14", "4L14"],
 			attract: ["8M", "7M", "6M", "5M", "4M"],
@@ -46314,6 +46349,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	absol: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M", "4M", "3M"],
 			airslash: ["8M"],
 			assurance: ["8M", "7E", "6E", "5E", "4E"],
@@ -48547,6 +48583,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	rayquaza: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M", "3M"],
 			airslash: ["9M", "9L1", "8M", "8L1", "7L30", "6L30", "5L35", "4L35", "4S1"],
 			ancientpower: ["9L1", "8L1", "7L15", "6L15", "5L45", "5S2", "4T", "4L15", "4S1", "3L15"],
@@ -51239,6 +51276,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	vespiquen: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M", "8M", "7M", "6M", "5M"],
 			aerialace: ["9M", "7M", "6M", "5M", "4M"],
 			agility: ["9M"],
@@ -52652,6 +52690,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	skuntank: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M", "8L9", "7L19", "6L32", "5L32"],
 			assurance: ["8M"],
 			attract: ["8M", "7M", "6M", "5M", "4M"],
@@ -54577,6 +54616,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	rotom: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L1", "6L1", "6S1", "5L1", "5S0", "4L1"],
 			charge: ["9M", "9L15", "8L15", "7L1", "6L1", "5L57", "4L43"],
@@ -55858,6 +55898,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	darkrai: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M", "4M"],
 			blizzard: ["9M", "7M", "6M", "5M", "4M"],
 			brickbreak: ["9M", "7M", "6M", "5M", "4M"],
@@ -56062,6 +56103,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	arceus: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M"],
 			aerialace: ["7M", "6M", "5M", "4M"],
 			agility: ["9M"],
@@ -60654,6 +60696,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	basculin: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["9M", "8M", "7E", "6E", "5E", "5D"],
 			aquajet: ["9L12", "8L12", "7L9", "6L13", "5L13"],
 			aquatail: ["8L44", "7T", "7L20", "6T", "6L28", "5T", "5L28"],
@@ -61809,6 +61852,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	scrafty: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M"],
 			amnesia: ["9M", "8M"],
 			assurance: ["8M"],
@@ -62007,6 +62051,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	yamask: {
 		learnset: {
+			evictionnotice: ["9M"],
 			afteryou: ["7T", "6T", "5T"],
 			allyswitch: ["8M", "7T", "7E", "6E"],
 			astonish: ["8L1", "7L1", "6L1", "5L1"],
@@ -62135,6 +62180,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	cofagrigus: {
 		learnset: {
+			evictionnotice: ["9M"],
 			afteryou: ["7T", "6T", "5T"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["8L1", "7L1", "6L1", "5L1"],
@@ -62899,6 +62945,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	zoroark: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M", "7M", "6M", "5M"],
 			agility: ["9M", "9L34", "8M", "8L34", "7L39", "6L39", "5L39", "5S0"],
 			assurance: ["8M"],
@@ -63005,6 +63052,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	zoroarkhisui: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["9M"],
 			agility: ["9M", "9L34"],
 			bittermalice: ["9L46", "9S0"],
@@ -65119,6 +65167,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	klink: {
 		learnset: {
+			targetpractice: ["9M"],
 			assurance: ["8M"],
 			autotomize: ["8L20", "7L31", "6L31", "5L31"],
 			bind: ["8L4", "7T", "7L21", "6T", "6L21", "5T", "5L21"],
@@ -65177,6 +65226,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	klang: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			assurance: ["8M"],
 			autotomize: ["8L20", "7L31", "6L31", "5L31"],
@@ -65239,6 +65289,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	klinklang: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			assurance: ["8M"],
 			autotomize: ["8L20", "7L31", "6L31", "5L31"],
@@ -67062,6 +67113,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	golurk: {
 		learnset: {
+			targetpractice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L1", "6L1", "5L1"],
 			block: ["7T", "6T", "5T"],
@@ -67420,6 +67472,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	bouffalant: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M"],
 			amnesia: ["8M", "7E", "6E", "5E"],
 			assurance: ["8M"],
@@ -67888,6 +67941,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	heatmor: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M", "5M"],
 			amnesia: ["8M", "8L45", "7L47", "6L44", "5L46"],
 			attract: ["8M", "7M", "6M", "5M"],
@@ -69787,6 +69841,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	genesect: {
 		learnset: {
+			targetpractice: ["9M"],
 			aerialace: ["7M", "6M", "5M"],
 			allyswitch: ["8M", "7T"],
 			assurance: ["8M"],
@@ -70648,6 +70703,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	greninja: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M", "7M", "6M"],
 			aerialace: ["9M", "9L33", "7M", "6M"],
 			attract: ["7M", "6M"],
@@ -73584,6 +73640,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	clauncher: {
 		learnset: {
+			targetpractice: ["9M"],
 			aquajet: ["9L15", "8L15", "7L43", "7E", "6L43", "6E"],
 			aquatail: ["9E", "8E", "7T", "6T"],
 			attract: ["8M", "7M", "6M"],
@@ -73654,6 +73711,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	clawitzer: {
 		learnset: {
+			targetpractice: ["9M"],
 			aquajet: ["9L15", "8L15", "7L49", "6L47"],
 			aquatail: ["7T", "6T"],
 			attract: ["8M", "7M", "6M"],
@@ -73965,6 +74023,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tyrantrum: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["7M", "6M"],
 			ancientpower: ["8L1", "7L26", "6L26"],
 			assurance: ["8M"],
@@ -75067,6 +75126,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	trevenant: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			astonish: ["9L1", "8L1", "7L1", "6L5"],
 			attract: ["8M", "7M", "6M"],
@@ -75937,6 +75997,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	yveltal: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["8M", "7M", "6M"],
 			aerialace: ["7M", "6M"],
 			airslash: ["8M", "8L35", "7L10", "6L10"],
@@ -76231,6 +76292,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	hoopa: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["9L1", "7T", "7L1", "6L1"],
 			astonish: ["9L6", "7L6", "6L6", "6S0"],
 			block: ["7T", "6T"],
@@ -76433,6 +76495,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	rowlet: {
 		learnset: {
+			targetpractice: ["9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -76512,6 +76575,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	dartrix: {
 		learnset: {
+			targetpractice: ["9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -76591,6 +76655,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	decidueye: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M", "7M"],
 			aerialace: ["9M"],
 			aircutter: ["9M"],
@@ -76694,6 +76759,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	decidueyehisui: {
 		learnset: {
+			targetpractice: ["9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M"],
 			airslash: ["9M"],
@@ -77246,6 +77312,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	pikipek: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "7M"],
 			aircutter: ["9M"],
@@ -77308,6 +77375,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	trumbeak: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "7M"],
 			aircutter: ["9M"],
@@ -77370,6 +77438,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	toucannon: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "7M"],
 			aircutter: ["9M"],
@@ -77517,6 +77586,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	gumshoos: {
 		learnset: {
+			evictionnotice: ["9M"],
 			attract: ["7M"],
 			bide: ["7L16"],
 			bite: ["9L19", "7L19"],
@@ -77783,6 +77853,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	vikavolt: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M", "7M", "7L19"],
 			agility: ["9M", "9L57", "8M", "8L57", "7L49"],
 			airslash: ["9M", "8M", "7L1"],
@@ -79729,6 +79800,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	salazzle: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M"],
 			acrobatics: ["9M", "8M", "7M"],
 			agility: ["9M"],
@@ -80446,6 +80518,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	passimian: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M", "7M"],
 			aerialace: ["7M"],
 			assurance: ["8M"],
@@ -80869,6 +80942,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	typenull: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["8L5", "7M", "7L20"],
 			airslash: ["8M", "8L30", "7L60", "7S1"],
 			confide: ["7M"],
@@ -80935,6 +81009,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	silvally: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aerialace: ["8L1", "7M", "7L20"],
 			airslash: ["8M", "8L30", "7L60"],
 			bite: ["8L1", "7L15"],
@@ -82199,6 +82274,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tapukoko: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["8M", "7M"],
 			aerialace: ["7M"],
 			agility: ["8M", "8L35", "7L53", "7S0", "7S1"],
@@ -82284,6 +82360,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tapulele: {
 		learnset: {
+			evictionnotice: ["9M"],
 			allyswitch: ["8M", "7T"],
 			aromatherapy: ["8L10", "7L1"],
 			aromaticmist: ["8L30", "7L1"],
@@ -82365,6 +82442,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tapubulu: {
 		learnset: {
+			evictionnotice: ["9M"],
 			brickbreak: ["8M", "7M"],
 			brutalswing: ["8M", "7M"],
 			bulkup: ["8M", "7M"],
@@ -82456,6 +82534,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tapufini: {
 		learnset: {
+			evictionnotice: ["9M"],
 			aquaring: ["8L15", "7L53", "7S0", "7S1"],
 			blizzard: ["8M", "7M"],
 			brine: ["8M", "8L25", "8S2", "7L32"],
@@ -83393,6 +83472,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	magearna: {
 		learnset: {
+			targetpractice: ["9M"],
 			afteryou: ["7T"],
 			agility: ["9M", "8M"],
 			aurasphere: ["9M", "9L66", "8M", "8L66", "7L81"],
@@ -83505,6 +83585,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	magearnaoriginal: {
 		learnset: {
+			targetpractice: ["9M"],
 			agility: ["9M", "8M"],
 			aurasphere: ["9M", "9L66", "8M", "8L66"],
 			aurorabeam: ["9L36", "8L36"],
@@ -83689,6 +83770,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	poipole: {
 		learnset: {
+			targetpractice: ["9M"],
 			acid: ["8L1", "8S2", "7L1"],
 			charm: ["8M", "8L21", "7L19", "7S0"],
 			confide: ["7M"],
@@ -83737,6 +83819,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	naganadel: {
 		learnset: {
+			targetpractice: ["9M"],
 			acid: ["8L1", "7L1"],
 			acrobatics: ["8M", "7M"],
 			aerialace: ["7M"],
@@ -84345,6 +84428,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	scorbunny: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			agility: ["9M", "9L20", "8M", "8L20"],
 			allyswitch: ["8M"],
@@ -84405,6 +84489,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	raboot: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			agility: ["9M", "9L24", "8M", "8L24"],
 			allyswitch: ["8M"],
@@ -84465,6 +84550,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	cinderace: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			agility: ["9M", "9L24", "8M", "8L24"],
 			allyswitch: ["8M"],
@@ -84639,6 +84725,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	inteleon: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "9L1", "8M", "8L1"],
 			agility: ["9M", "8M"],
 			aircutter: ["9M"],
@@ -85877,6 +85964,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	silicobra: {
 		learnset: {
+			targetpractice: ["9M"],
 			attract: ["8M"],
 			belch: ["9E", "8E"],
 			bodyslam: ["9M"],
@@ -85924,6 +86012,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	sandaconda: {
 		learnset: {
+			targetpractice: ["9M"],
 			attract: ["8M"],
 			bodypress: ["9M", "8M"],
 			bodyslam: ["9M"],
@@ -85981,6 +86070,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	cramorant: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M", "9E", "8E"],
 			agility: ["9M", "8M"],
@@ -88124,6 +88214,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	duraludon: {
 		learnset: {
+			targetpractice: ["9M"],
 			attract: ["8M"],
 			bodypress: ["9M", "8M"],
 			bodyslam: ["9M", "8M"],
@@ -88282,6 +88373,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	dragapult: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			agility: ["9M", "9L24", "8M", "8L24"],
 			allyswitch: ["8M"],
@@ -88796,6 +88888,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	zarude: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			aerialace: ["9M"],
 			assurance: ["8M"],
@@ -88887,6 +88980,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	zarudedada: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M", "8M"],
 			aerialace: ["9M"],
 			assurance: ["8M"],
@@ -89207,6 +89301,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	calyrex: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["9M", "8M"],
 			allyswitch: ["8M"],
 			aromatherapy: ["8L40"],
@@ -89284,6 +89379,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	calyrexice: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["9M", "8M"],
 			allyswitch: ["8M"],
 			aromatherapy: ["8L40"],
@@ -89400,6 +89496,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	calyrexshadow: {
 		learnset: {
+			evictionnotice: ["9M"],
 			agility: ["9M", "9L1", "8M", "8L1", "8S0"],
 			allyswitch: ["8M"],
 			aromatherapy: ["8L40"],
@@ -91222,6 +91319,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	arboliva: {
 		learnset: {
+			targetpractice: ["9M"],
 			absorb: ["9L5"],
 			alluringvoice: ["9M"],
 			bulletseed: ["9M"],
@@ -91318,6 +91416,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	scovillain: {
 		learnset: {
+			targetpractice: ["9M"],
 			bite: ["9L4"],
 			bulletseed: ["9M", "9L21"],
 			burningjealousy: ["9M"],
@@ -92426,6 +92525,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	bombirdier: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M"],
 			aircutter: ["9M"],
@@ -93144,6 +93244,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	maschiff: {
 		learnset: {
+			evictionnotice: ["9M"],
 			bite: ["9L14"],
 			bodyslam: ["9M"],
 			charm: ["9M"],
@@ -93191,6 +93292,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	mabosstiff: {
 		learnset: {
+			evictionnotice: ["9M"],
 			bite: ["9L14"],
 			bodyslam: ["9M"],
 			charm: ["9M"],
@@ -93543,6 +93645,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	sandyshocks: {
 		learnset: {
+			targetpractice: ["9M"],
 			bodypress: ["9M"],
 			bodyslam: ["9M"],
 			bulldoze: ["9M", "9L14"],
@@ -93955,6 +94058,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	ironmoth: {
 		learnset: {
+			targetpractice: ["9M"],
 			acidspray: ["9M", "9L1"],
 			acrobatics: ["9M"],
 			agility: ["9M"],
@@ -94081,6 +94185,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	ironjugulis: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			aircutter: ["9M", "9L1"],
 			airslash: ["9M", "9L56"],
@@ -94230,6 +94335,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	ironbundle: {
 		learnset: {
+			targetpractice: ["9M"],
 			acrobatics: ["9M"],
 			agility: ["9M", "9L63"],
 			aircutter: ["9M"],
@@ -95525,6 +95631,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	okidogi: {
 		learnset: {
+			evictionnotice: ["9M"],
 			bite: ["9L1"],
 			bodypress: ["9M"],
 			bodyslam: ["9M"],
@@ -95599,6 +95706,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	munkidori: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M"],
 			batonpass: ["9M"],
 			calmmind: ["9M"],
@@ -95664,6 +95772,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	fezandipiti: {
 		learnset: {
+			evictionnotice: ["9M"],
 			acidspray: ["9M"],
 			acrobatics: ["9M"],
 			aerialace: ["9M"],
@@ -95816,6 +95925,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	archaludon: {
 		learnset: {
+			targetpractice: ["9M"],
 			aurasphere: ["9M"],
 			bodypress: ["9M"],
 			bodyslam: ["9M"],
@@ -96252,6 +96362,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	pecharunt: {
 		learnset: {
+			targetpractice: ["9M"],
 			acidspray: ["9M"],
 			astonish: ["9L1"],
 			contaminate: ["9T"],

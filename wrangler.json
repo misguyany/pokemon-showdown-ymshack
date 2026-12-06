@@ -1,5 +1,5 @@
 {
 "name": "pokemon-showdown-ymshack",
 "main": "src/server",
-"compatibility_date": "2026-12-06"
+"compatibility_date":"2026-12-01"
 }

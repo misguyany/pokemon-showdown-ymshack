@@ -7797,7 +7797,7 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	magmaglob: {
 		name: "Magma Glob",
-		desc: "Sets up a hazard lasting 3 turns on the opposing side of the field, burning each opposing Pokemon that switches in, unless it is a Flying-type Pokemon or has the Levitate Ability. Can be removed from the opposing side if any Pokemon uses Tidy Up, or if any opposing Pokemon uses Mortal Spin, Rapid Spin, or Defog successfully, is hit by Defog, or a grounded Fire-type Pokemon switches in. Safeguard prevents the opposing party from being burned on switch-in, but a substitute does not.",
+		desc: "Sets up a hazard lasting 3 turns on the opposing side of the field, burning each opposing Pokemon that switches in, unless it is a Flying-type or Water-type Pokemon or has the Levitate Ability. Can be removed from the opposing side if any Pokemon uses Tidy Up, or if any opposing Pokemon uses Mortal Spin, Rapid Spin, or Defog successfully, is hit by Defog, or a grounded Fire-type Pokemon switches in. Safeguard prevents the opposing party from being burned on switch-in, but a substitute does not.",
 		shortDesc: "Burns grounded foes on switch-in.",
 		
 		start: "  A pool of magma spread around {TEAM}!",

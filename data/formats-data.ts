@@ -6415,4 +6415,26 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "(DOU)",
 		natDexTier: "OU",
 	},
+	egglet: {
+		tier: "LC",
+	},
+	scrambird: {
+		tier: "NFE",
+	},
+	toritoregg: {
+		tier: "OU",
+		doublesTier: "(DOU)",
+		natDexTier: "OU",
+	},
+	braybug: {
+		tier: "LC",
+	},
+	equoon: {
+		tier: "NFE",
+	},
+	mulegant: {
+		tier: "OU",
+		doublesTier: "(DOU)",
+		natDexTier: "OU",
+	},
 };

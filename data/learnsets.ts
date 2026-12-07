@@ -1999,6 +1999,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			highhorsepower: ["9E"],
 			heatcrash: ["9E"],
 			tarshot: ["9E"],
+			gmaxsteelsurge: ["9E"],
 		},
 	},
 	screwedriver: {

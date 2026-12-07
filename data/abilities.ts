@@ -30,6 +30,9 @@ Ratings and how they work:
 	  The sort of ability that defines metagames.
 	ex. Imposter, Shadow Tag
 
+
+
+	cacadoodoo
 */
 
 export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {

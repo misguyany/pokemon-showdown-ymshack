@@ -105266,7 +105266,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			rockblast: ["9M"],
 			rockslide: ["9M"],
 			rocktomb: ["9M"],
-			rototiller: ["9L1"],
+			rototiller: ["7L1"],
 			scratch: ["9L1"],
 			seedbomb: ["9M", "9L45"],
 			shadowclaw: ["9M"],

@@ -1995,7 +1995,8 @@ export class BattleActions {
 	runMegaEvoY?: (this: BattleActions, pokemon: Pokemon) => boolean;
 
 	canTerastallize(pokemon: Pokemon) {
-		if (pokemon.getItem().zMove || pokemon.canMegaEvo || this.dex.gen !== 9 || pokemon.baseSpecies.id === 'shadowbuddy') {
+		if (pokemon.getItem().zMove || pokemon.canMegaEvo || this.dex.gen !== 9 || pokemon.baseSpecies.id === 'shadowbuddy' ||
+			(pokemon.baseSpecies.id === 'terapagos' && this.battle.ruleTable.has('terapagosterastallizationclause'))) {
 			if (pokemon.getItem().id === 'abominablebuddykugelblitz') {
 				return pokemon.teraType;
 			} else {

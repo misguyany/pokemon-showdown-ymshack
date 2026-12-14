@@ -645,6 +645,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			hail: ["9M"],
 			steelwing:["9M"],
 			rocktomb:["9M"],
+			heavyslam:["9M"],
 		},
 	},
 	jellunri: {

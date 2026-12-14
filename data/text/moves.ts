@@ -65,6 +65,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "The effects of all room moves are cleared upon using this move. If both the user and the target have not fainted, the target is forced to switch out and be replaced with a random unfainted ally. This effects all adjacent Pokemon, including the user, though the user is allowed to choose an ally to switch into. This effect fails if the target used Ingrain previously, has the Suction Cups Ability, or this move hit a substitute.",
 		shortDesc: "Clears rooms. Forces everyone to switch to a random ally, except the user, who must choose an ally to switch into. Always goes last.",
 	},
+	ejaculater: {
+		name: "Ejaculater",
+		desc: "Upon using this move, the user becomes trapped. Deals damage two turns after this move is used, then the user is forced to switch out. At the end of that turn, the damage is calculated at that time and dealt to the Pokemon at the position the target had when the move was used. If the user is no longer active at the time, damage is calculated based on the user's natural Special Attack stat, types, and level, with no boosts from its held item or Ability. Fails if this move, Future Sight, or Doom Desire is already in effect for the target's position. Also if you didnt notice the joke is that your guy jerks off and busts on the opponent not sure how obvious that was",
+		shortDesc: "Hits two turns after being used. User becomes trapped and then pivots out on hit.",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

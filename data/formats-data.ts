@@ -89,6 +89,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	maelstrim: {
 		tier: "OU",
 	},
+	testically: {
+		tier: "LC",
+	},
+	testiball: {
+		tier: "NFE",
+	},
+	testiclops: {
+		tier: "OU",
+	},
 	bulbasaur: {
 		tier: "LC",
 	},

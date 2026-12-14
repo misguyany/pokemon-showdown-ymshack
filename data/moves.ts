@@ -406,6 +406,43 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Steel",
 	},
+	ejaculater: {
+		num: 9009,
+		accuracy: 100,
+		basePower: 120,
+		category: "Special",
+		name: "Ejaculater",
+		pp: 10,
+		priority: 0,
+		flags: { allyanim: 1, metronome: 1, futuremove: 1 },
+		ignoreImmunity: true,
+		onTry(source, target) {
+			if (!target.side.addSlotCondition(target, 'futuremove')) return false;
+			this.hint("Something terrible is coming..!");
+			if (source.isActive) source.addVolatile('trapped');
+			Object.assign(target.side.slotConditions[target.position]['futuremove'], {
+				move: 'ejaculater',
+				source,
+				moveData: {
+					id: 'ejaculater',
+					name: "Ejaculater",
+					accuracy: 100,
+					basePower: 120,
+					category: "Special",
+					priority: 0,
+					flags: { allyanim: 1, metronome: 1, futuremove: 1 },
+					ignoreImmunity: false,
+					effectType: 'Move',
+					type: 'Water',
+					selfSwitch: true,
+				},
+			});
+			this.add('-start', source, 'move: Ejaculater');
+			return this.NOT_FAIL;
+		},
+		target: "normal",
+		type: "Water",
+	},
 	"10000000voltthunderbolt": {
 		num: 719,
 		accuracy: true,
@@ -16407,8 +16444,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	selfdestruct: {
 		num: 120,
 		accuracy: 100,
-		basePower: 200,
-		category: "Physical",
+		basePower: 250,
+		category: "Special",
 		name: "Self-Destruct",
 		pp: 5,
 		priority: 0,

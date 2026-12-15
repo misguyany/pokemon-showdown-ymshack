@@ -57,7 +57,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 					this.hint("Scrub..!");
 				} else if (r === 6) {
 					this.hint("Noob..!");
-				} else if (r === 5) {
+				} else if (r === 7) {
 					this.hint("Wreeeecked!");
 				}
 			// will shatter screens through sub, before you hit

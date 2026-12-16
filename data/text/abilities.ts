@@ -18,6 +18,11 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "The accuracy of moves used against this Pokemon is multiplied by 0.33.",
 		shortDesc: "This Pokemon's evasiveness is 3×.",
 	},
+	mangoboost: {
+		name: "Mango Boost",
+		desc: "If this Pokemon eats a held Berry, its attack stat is doubled in addition to the Berry's effect. This effect can also activate after the effects of Bug Bite, Fling, Pluck, Stuff Cheeks, and Teatime if the eaten Berry had an effect on this Pokemon.",
+		shortDesc: "If this Pokemon eats a Berry, its attack stat is doubled after the Berry's effect.",
+	},
 	noability: {
 		name: "No Ability",
 		shortDesc: "Does nothing.",

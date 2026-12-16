@@ -83,6 +83,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	kamigami: {
 		tier: "OU",
 	},
+	mangoose: {
+		tier: "ZU",
+	},
 	nodebuilder: {
 		tier: "OU",
 	},

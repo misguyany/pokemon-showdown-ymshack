@@ -78,6 +78,23 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		name: "Hyperagile",
 		rating: 1.5,
 	},
+	mangoboost: {
+		onEatItem(item, pokemon) {
+			if (pokemon !== this.effectState.target) return;
+			pokemon.addVolatile('mangoboost');
+		},
+		condition: {
+			onModifyAtk(atk, pokemon) {
+				if (!pokemon.ignoringAbility()) {
+					return this.chainModify(2);
+				}
+			},
+		},
+		flags: {},
+		name: "Mango Boost",
+		rating: 2,
+		num: 167,
+	},
 	adaptability: {
 		onModifySTAB(stab, source, target, move) {
 			if (move.forceSTAB || source.hasType(move.type)) {

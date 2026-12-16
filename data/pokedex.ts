@@ -371,6 +371,17 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "White",
 		eggGroups: ["Human-Like"],
 	},
+	mangoose: {
+		num: 335,
+		name: "Mangoose",
+		types: ["Grass"],
+		baseStats: { hp: 73, atk: 115, def: 60, spa: 45, spd: 60, spe: 105 },
+		abilities: { 0: "Guts", 1: "Toxic Boost", H: "Mango Boost" },
+		heightm: 2.4,
+		weightkg: 60.3,
+		color: "Red",
+		eggGroups: ["Field", "Grass"],
+	},
 	nodebuilder: {
 		num: 9021,
 		name: "Nodebuilder",

@@ -2643,7 +2643,6 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			waterpulse: ["9M"],
 			acidspray: ["9M"],
 			psybeam: ["9M"],
-			disarmingvoice: ["9M"],
 			poisontail: ["9M"],
 			swift: ["9M"],
 			rocktomb: ["9M"],

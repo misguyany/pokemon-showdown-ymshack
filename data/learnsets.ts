@@ -2624,7 +2624,6 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			drainingkiss: ["9L15"],
 			round: ["9L19"],
 			mudbomb: ["9L23"],
-			mudbomb: ["9L26"],
 			magicalleaf: ["9L30"],
 			bulldoze: ["9L33"],
 			earthpower: ["9L37"],

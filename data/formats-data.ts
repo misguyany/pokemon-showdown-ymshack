@@ -101,6 +101,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	testiclops: {
 		tier: "OU",
 	},
+	yummyelephant: {
+		tier: "OU",
+	},
 	bulbasaur: {
 		tier: "LC",
 	},

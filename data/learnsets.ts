@@ -2325,7 +2325,6 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			gyroball: ["9M"],
 			smartstrike: ["9M"],
 			cut: ["9M"],
-			suckerpunch: ["9E"],
 			rototiller: ["9E"],
 		},
 	},

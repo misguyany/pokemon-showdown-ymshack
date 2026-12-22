@@ -348,7 +348,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		recoil: [33, 100],
 		secondary: {
-			chance: 10,
+			chance: 20,
 			volatileStatus: 'flinch',
 		},
 		target: "normal",

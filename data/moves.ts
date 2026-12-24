@@ -455,6 +455,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		ohko: true,
 		target: "allAdjacentFoes",
 		type: "Normal",
+		ignoreImmunity: true,
+		ignoreAbility: true,
 		zMove: { basePower: 180 },
 		maxMove: { basePower: 130 },
 	},

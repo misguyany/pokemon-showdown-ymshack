@@ -70,6 +70,11 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Upon using this move, the user becomes trapped. Deals damage two turns after this move is used, then the user is forced to switch out. At the end of that turn, the damage is calculated at that time and dealt to the Pokemon at the position the target had when the move was used. If the user is no longer active at the time, damage is calculated based on the user's natural Special Attack stat, types, and level, with no boosts from its held item or Ability. Fails if this move, Future Sight, or Doom Desire is already in effect for the target's position. Also if you didnt notice the joke is that your guy jerks off and busts on the opponent not sure how obvious that was",
 		shortDesc: "Hits two turns after being used. User becomes trapped and then pivots out on hit.",
 	},
+	"4thwall": {
+		name: "4th Wall",
+		desc: "Deals damage to the targets equal to the target's maximum HP. This move does not check accuracy and its effects ignore the Abilities and type immunities of other Pokemon.",
+		shortDesc: "OHKOs the target(s). Ignores the Abilities and type immunities of other Pokemon; never misses.",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

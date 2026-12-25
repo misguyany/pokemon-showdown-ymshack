@@ -22007,4 +22007,16 @@ terroot: {
 		evoLevel: 30,
 		eggGroups: ["Field"],
 	},
+	florafluff: {
+		num: 2032,
+		name: "Florafluff",
+		types: ["Grass", "Flying"],
+		baseStats: { hp: 60, atk: 30, def: 50, spa: 94, spd: 70, spe: 128 },
+		abilities: { 0: "Fluffy", 1: "Flower Veil", H: "Friend Guard" },
+		heightm: 0.4,
+		weightkg: 17.6,
+		color: "Brown",
+		tags: ["Etherian"],
+		eggGroups: ["Field", "Bug"],
+	},
 };

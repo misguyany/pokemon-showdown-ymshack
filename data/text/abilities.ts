@@ -23,6 +23,21 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "If this Pokemon eats a held Berry, its attack stat is doubled in addition to the Berry's effect. This effect can also activate after the effects of Bug Bite, Fling, Pluck, Stuff Cheeks, and Teatime if the eaten Berry had an effect on this Pokemon.",
 		shortDesc: "If this Pokemon eats a Berry, its attack stat is doubled after the Berry's effect.",
 	},
+	superfatgyatt: {
+		name: "Superfat Gyatt",
+		desc: "On switch-in, this Pokemon has a 20% chance to infatuate opponents, regardless of the genders of either Pokemon. Pokemon behind a substitute are immune.",
+		shortDesc: "On switch-in, 20% chance to infatuate opponents; ignores gender.",
+	},
+	fanumdrive: {
+		name: "Fanum Drive",
+		desc: "If Electric Terrain is active or this Pokemon uses a held Sigma Energy, this Pokemon's Attack and Special Attack are doubled and the Pokemon becomes confused. If this effect was started by Electric Terrain, a held Sigma Energy will not activate and the effect ends when Electric Terrain is no longer active. If this effect was started by a held Sigma Energy, it ends when this Pokemon is no longer active.",
+		shortDesc: "Electric Terrain active or Sigma Energy used double Attack and Special Attack and confuse this Pokemon.",
+
+		activate: "  The Electric Terrain activated {POKEMON}'s Fanum Drive!",
+		activateFromItem: "  {POKEMON} used its Sigma Energy to activate its Fanum Drive!",
+		start: "  {POKEMON}'s aura was heightened!",
+		end: "  The effects of {POKEMON}'s Fanum Drive wore off!",
+	},
 	noability: {
 		name: "No Ability",
 		shortDesc: "Does nothing.",

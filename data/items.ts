@@ -19,6 +19,31 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			pokemon.addVolatile('curse');
 		},
 	},
+	sigmaenergy: {
+		name: "Sigma Energy",
+		spritenum: 10000,
+		fling: {
+			basePower: 30,
+		},
+		onSwitchInPriority: -2,
+		onStart(pokemon) {
+			this.effectState.started = true;
+			((this.effect as any).onUpdate as (p: Pokemon) => void).call(this, pokemon);
+		},
+		onUpdate(pokemon) {
+			if (!this.effectState.started || pokemon.transformed) return;
+
+			if (pokemon.hasAbility('fanumdrive') && !this.field.isTerrain('electricterrain') && pokemon.useItem()) {
+				pokemon.addVolatile('fanumdrive');
+			}
+		},
+		onTakeItem(item, source) {
+			if (source.baseSpecies.tags.includes("Paradox")) return false;
+			return true;
+		},
+		num: 10000,
+		gen: 9,
+	},
 	abilityshield: {
 		name: "Ability Shield",
 		spritenum: 746,

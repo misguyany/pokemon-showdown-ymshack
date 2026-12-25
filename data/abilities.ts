@@ -93,7 +93,73 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: {},
 		name: "Mango Boost",
 		rating: 2,
-		num: 167,
+		num: 9001,
+	},
+	superfatgyatt: {
+		onStart(pokemon) {
+			let activated = false;
+			for (const target of pokemon.adjacentFoes()) {
+				if (target.volatiles['substitute']) {
+					this.add('-immune', target);
+				} else {
+					if (this.randomChance(2, 10)) {
+						if (!activated) {
+							this.add('-ability', pokemon, 'Superfat Gyatt');
+							activated = true;
+				}
+					target.addVolatile('rizzlebeam', target, pokemon, null, true);
+				}
+				}
+			}
+		},
+		flags: {},
+		name: "Superfat Gyatt",
+		rating: 3.5,
+		num: 9002,
+	},
+	fanumdrive: {
+		onSwitchInPriority: -2,
+		onStart(pokemon) {
+			this.singleEvent('TerrainChange', this.effect, this.effectState, pokemon);
+		},
+		onTerrainChange(pokemon) {
+			if (this.field.isTerrain('electricterrain')) {
+				pokemon.addVolatile('fanumdrive');
+			} else if (!pokemon.volatiles['fanumdrive']?.fromBooster) {
+				pokemon.removeVolatile('fanumdrive');
+			}
+		},
+		onEnd(pokemon) {
+			delete pokemon.volatiles['fanumdrive'];
+			this.add('-end', pokemon, 'Fanum Drive', '[silent]');
+		},
+		condition: {
+			noCopy: true,
+			onStart(pokemon, source, effect) {
+				if (effect?.name === 'Sigma Energy') {
+					this.effectState.fromBooster = true;
+					this.add('-activate', pokemon, 'ability: Fanum Drive', '[fromitem]');
+				} else {
+					this.add('-activate', pokemon, 'ability: Fanum Drive');
+				}
+				pokemon.addVolatile('confusion');
+			},
+			onModifyAtkPriority: 5,
+			onModifyAtk(atk, pokemon) {
+				return this.chainModify(2);
+			},
+			onModifySpAPriority: 5,
+			onModifySpA(spa, pokemon) {
+				return this.chainModify(2);
+			},
+			onEnd(pokemon) {
+				this.add('-end', pokemon, 'Fanum Drive');
+			},
+		},
+		flags: { failroleplay: 1, noreceiver: 1, noentrain: 1, notrace: 1, failskillswap: 1, notransform: 1 },
+		name: "Fanum Drive",
+		rating: 3,
+		num: 9003,
 	},
 	adaptability: {
 		onModifySTAB(stab, source, target, move) {

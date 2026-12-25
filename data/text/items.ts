@@ -3,6 +3,10 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Abominable Buddy Kugelblitz",
 		shortDesc: "If not Light Buddy or Light Buddy-Stellar, curses the holder. If held by Light Buddy-Stellar, a few things might happen."
 	},
+	sigmaenergy: {
+		name: "Sigma Energy",
+		shortDesc: "Activates Fanum Drive. Single use.",
+	},
 	abilityshield: {
 		name: "Ability Shield",
 		shortDesc: "Holder's Ability cannot be changed, suppressed, or ignored by any effect.",

@@ -75,6 +75,19 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Deals damage to the targets equal to the target's maximum HP. This move does not check accuracy and its effects ignore the Abilities and type immunities of other Pokemon.",
 		shortDesc: "OHKOs the target(s). Ignores the Abilities and type immunities of other Pokemon; never misses.",
 	},
+	soapybomb: {
+		name: "Soapy Bomb",
+		desc: "If this move is successful, it causes the target's Attack and Special Attack to be lowered by 1 stage at the end of each turn for 3 turns.",
+		shortDesc: "Target's Attack and Special Attack are lowered by 1 stage for 3 turns.",
+
+		start: "  {POKEMON} got covered in slippery soap!",
+	},
+	rizzlebeam: {
+		name: "Rizzle Beam",
+		shortDesc: "Has a 30% chance to infatuate the target; ignores gender.",
+
+		activate: "  {POKEMON} is rizzing up the huz!",
+	},
 	"10000000voltthunderbolt": {
 		name: "10,000,000 Volt Thunderbolt",
 		desc: "Has a very high chance for a critical hit.",

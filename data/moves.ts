@@ -460,6 +460,84 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { basePower: 180 },
 		maxMove: { basePower: 130 },
 	},
+	soapybomb: {
+		num: 9011,
+		accuracy: 85,
+		basePower: 60,
+		category: "Special",
+		name: "Soapy Bomb",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, bullet: 1 },
+		condition: {
+			noCopy: true,
+			duration: 4,
+			onStart(pokemon) {
+				this.add('-start', pokemon, 'Soapy Bomb');
+			},
+			onUpdate(pokemon) {
+				if (this.effectState.source && !this.effectState.source.isActive) {
+					pokemon.removeVolatile('soapybomb');
+				}
+			},
+			onResidualOrder: 14,
+			onResidual(pokemon) {
+				this.boost({ atk: -1, spa: -1 }, pokemon, this.effectState.source);
+			},
+			onEnd(pokemon) {
+				this.add('-end', pokemon, 'Soapy Bomb', '[silent]');
+			},
+		},
+		secondary: {
+			chance: 100,
+			volatileStatus: 'soapybomb',
+		},
+		target: "normal",
+		type: "Water",
+	},
+	rizzlebeam: {
+		num: 9012,
+		accuracy: 100,
+		basePower: 80,
+		category: "Special",
+		name: "Rizzle Beam",
+		pp: 5,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		condition: {
+			noCopy: true, // doesn't get copied by Baton Pass
+			onStart(pokemon, source, effect) {
+				if (!this.runEvent('Attract', pokemon, source)) {
+					this.debug('Attract event failed');
+					return false;
+				}
+					this.add('-start', pokemon, 'Attract');
+			},
+			onUpdate(pokemon) {
+				if (this.effectState.source && !this.effectState.source.isActive && pokemon.volatiles['rizzlebeam']) {
+					this.debug(`Removing Rizzed Up volatile on ${pokemon}`);
+					pokemon.removeVolatile('rizzlebeam');
+				}
+			},
+			onBeforeMovePriority: 2,
+			onBeforeMove(pokemon, target, move) {
+				this.add('-activate', pokemon, 'move: Attract', '[of] ' + this.effectState.source);
+				if (this.randomChance(1, 2)) {
+					this.add('cant', pokemon, 'Attract');
+					return false;
+				}
+			},
+			onEnd(pokemon) {
+				this.add('-end', pokemon, 'Attract', '[silent]');
+			},
+		},
+		secondary: {
+			chance: 30,
+			volatileStatus: 'rizzlebeam',
+		},
+		target: "normal",
+		type: "Dragon",
+	},
 	"10000000voltthunderbolt": {
 		num: 719,
 		accuracy: true,
@@ -1176,8 +1254,10 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 			noCopy: true, // doesn't get copied by Baton Pass
 			onStart(pokemon, source, effect) {
 				if (!(pokemon.gender === 'M' && source.gender === 'F') && !(pokemon.gender === 'F' && source.gender === 'M')) {
+					if (!source.hasAbility( 'superfatgyatt' )) {
 					this.debug('incompatible gender');
 					return false;
+				}
 				}
 				if (!this.runEvent('Attract', pokemon, source)) {
 					this.debug('Attract event failed');

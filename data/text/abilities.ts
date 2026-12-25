@@ -38,6 +38,11 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		start: "  {POKEMON}'s aura was heightened!",
 		end: "  The effects of {POKEMON}'s Fanum Drive wore off!",
 	},
+	eyesore: {
+		name: "Eyesore",
+		desc: "On switch-in, this Pokemon raises the Attack of all other Pokemon on the field by 1 stage.",
+		shortDesc: "On switch-in, this Pokemon raises the Attack of all other Pokemon by 1 stage.",
+	},
 	noability: {
 		name: "No Ability",
 		shortDesc: "Does nothing.",

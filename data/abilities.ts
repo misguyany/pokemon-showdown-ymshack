@@ -161,6 +161,24 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 3,
 		num: 9003,
 	},
+	eyesore: {
+		onStart(pokemon) {
+			let activated = false;
+			for (const target of [pokemon.adjacentFoes(), ...pokemon.adjacentAllies()]) {
+				if (!activated) {
+					this.add('-ability', pokemon, 'Eyesore', 'boost');
+					activated = true;
+				}
+				else {
+					this.boost({ atk: 1 }, target, pokemon, null, true);
+				}
+			}
+		},
+		flags: {},
+		name: "Eyesore",
+		rating: -1,
+		num: 9004,
+	},
 	adaptability: {
 		onModifySTAB(stab, source, target, move) {
 			if (move.forceSTAB || source.hasType(move.type)) {

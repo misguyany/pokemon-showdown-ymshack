@@ -21965,7 +21965,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 			pokemon.removeVolatile('beakblast');
 		},
 		target: "normal",
-		type: "Flying",
+		type: "Psychic",
 	},
 	instantinjection: {
 		num: -1006,

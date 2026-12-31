@@ -21937,4 +21937,66 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Fairy",
 	},
+	starryspiral: {
+		num: -1005,
+		accuracy: 100,
+		basePower: 100,
+		category: "Special",
+		name: "Starry Spiral",
+		pp: 10,
+		priority: -3,
+		flags: { protect: 1, failmefirst: 1, nosleeptalk: 1, noassist: 1, failcopycat: 1, failinstruct: 1 },
+		priorityChargeCallback(pokemon) {
+			pokemon.addVolatile('starryspiral');
+		},
+		condition: {
+			duration: 1,
+			onStart(pokemon) {
+				this.add('-singleturn', pokemon, 'move: Starry Spiral');
+			},
+			onHit(target, source, move) {
+				if (this.checkMoveMakesContact(move, source, target)) {
+					source.addVolatile('confuse', target);
+				}
+			},
+		},
+		// FIXME: onMoveAborted(pokemon) {pokemon.removeVolatile('starryspiral')},
+		onAfterMove(pokemon) {
+			pokemon.removeVolatile('beakblast');
+		},
+		target: "normal",
+		type: "Flying",
+	},
+	instantinjection: {
+		num: -1006,
+		accuracy: 100,
+		basePower: 50,
+		category: "Physical",
+		name: "Instant Injection",
+		pp: 15,
+		priority: 1,
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		secondary: {
+			chance: 20,
+			status: 'psn',
+		},
+		target: "normal",
+		type: "Poison",
+	},
+	buzzkill: {
+		num: -1007,
+		accuracy: 80,
+		basePower: 60,
+		category: "Special",
+		name: "Buzzkill",
+		pp: 10,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, slicing: 1 },
+		critRatio: 2,
+		multihit: 2,
+		target: "normal",
+		type: "Steel",
+		zMove: { basePower: 180 },
+		maxMove: { basePower: 140 },
+	},
 };

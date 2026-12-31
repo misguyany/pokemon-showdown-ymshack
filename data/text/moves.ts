@@ -7833,4 +7833,21 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 
 		damage: "#crash",
 	},
+	starryspiral: {
+		name: "Starry Spiral",
+		desc: "If the user is hit by a contact move this turn before it can execute this move, the attacker is confused.",
+		shortDesc: "Confuses on contact with the user before it moves.",
+
+		start: "  {POKEMON} started swirling cosmic energy!",
+	},
+	instantinjection: {
+		name: "Instant Injection",
+		desc: "Has a 20% chance to poison the target.",
+		shortDesc: "20% chance to poison the target.",
+	},
+	buzzkill: {
+		name: "Buzzkill",
+		desc: "Hits twice. If the first hit breaks the target's substitute, it will take damage for the second hit. Has a higher chance for a critical hit.",
+		shortDesc: "Hits 2 times in one turn. High critical hit ratio.",
+	},
 };

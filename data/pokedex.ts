@@ -22116,4 +22116,16 @@ terroot: {
 		evoLevel: 30,
 		eggGroups: ["Bug"],
 	},
+	cromite: {
+		num: 2040,
+		name: "Cromite",
+		types: ["Rock", "Water"],
+		baseStats: { hp: 68, atk: 75, def: 95, spa: 65, spd: 50, spe: 46 },
+		abilities: { 0: "Rough Skin", 1: "Dry Skin", H: "Hydration" },
+		heightm: 0.7,
+		weightkg: 33.2,
+		color: "Brown",
+		tags: ["Etherian"],
+		eggGroups: ["Water 1", "Mineral"],
+	},
 };
